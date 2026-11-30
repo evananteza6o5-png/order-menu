@@ -177,6 +177,8 @@
               function orderViaWhatsApp() {
                 const name = document.getElementById('cust-name').value.trim();
                 const location = document.getElementById('cust-location').value.trim();
+                  const contact = document.getElementById('phone').value.trim();
+                  
           
                 if (cart.length === 0) {
                   alert("Your cart is empty!");
@@ -194,7 +196,7 @@
                   return `• ${item.qty}x ${item.name} - UGX ${subtotal.toLocaleString()}`;
                 }).join('\n');
           
-                const message = `*NEW ORDER*\n*Name:* ${name}\n*Location:* ${location}\n\n*Items:*\n${itemsText}\n\n*Total: UGX ${total.toLocaleString()}*`;
+                const message = `*NEW ORDER*\nName: ${name}\nLocation: ${location}\ncontact:${contact}\n\nItems:\n${itemsText}\n\nTotal: UGX ${total.toLocaleString()}`;
           
                 const url = `https://wa.me/256752791081?text=${encodeURIComponent(message)}`;
                 window.open(url, '_blank');
