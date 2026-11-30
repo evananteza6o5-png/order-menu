@@ -120,7 +120,7 @@
              <label>Address</label>
               <input type="text" id="cust-location" placeholder="Delivery Location (e.g., Ntinda, Kisaasi)" required>
                 <label>Contact</label>
-                <input type="tel" id="phone" placeholder="07xxxxxxx"  max="10" pattern="[0-9]{10}" required>
+                <input type="tel" id="phone" placeholder="07xxxxxxx" min="10" max="10" pattern="[0-9]{10}" required>
           
               <button class="btn-wa" onclick="orderViaWhatsApp()">Send your order</button>
             </div>
