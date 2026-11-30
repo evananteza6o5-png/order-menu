@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <META NAME="viewport"content="width=device-width,intial-scale=1.0">
-        <title>WhatsApp Order Cart</title>
+        <title> Order Cart</title>
         <style>
          body { font-family: Arial, sans-serif; display: flex; flex-wrap: wrap; gap: 30px; padding: 20px; }
          .products, .cart { border: 1px solid #ccc; padding: 20px; border-radius: 8px; width: 320px; }
@@ -119,6 +119,8 @@
              <input type="text" id="cust-name" placeholder="Your Name" required>
              <label>Address</label>
               <input type="text" id="cust-location" placeholder="Delivery Location (e.g., Ntinda, Kisaasi)" required>
+                <label>Contact</label>
+                <input type="tel" id="phone" placeholder="07xxxxxxx"  max="10" pattern="[0-9]{10}" required>
           
               <button class="btn-wa" onclick="orderViaWhatsApp()">Send your order</button>
             </div>
@@ -127,7 +129,6 @@
             <script>
               let cart = [];
           
-              // REPLACE THIS WITH YOUR WHATSAPP NUMBER (256 + 9 digits, no '+' or leading '0')
               const YOUR_WHATSAPP_NUMBER = "256752791081"; 
           
               function addToCart(name, price) {
